@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MailGuard - Spam Email Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✉ MailGuard</div>
+    <span>EMAIL SECURITY SYSTEM</span>
+</header>
+
+<main>
+    <section class="hero">
+        <p class="tag">SMART EMAIL PROTECTION</p>
+        <h1>Spam Email <span>Detection</span></h1>
+        <p class="subtitle">
+            Protect your inbox by identifying suspicious
+            and unwanted emails.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Analyze Your Email</h2>
+        <p class="description">
+            Enter the email details below to check for spam.
+        </p>
+
+        <label for="subject">Email Subject</label>
+        <input
+            type="text"
+            id="subject"
+            placeholder="Enter email subject"
+        >
+
+        <label for="sender">Sender Email Address</label>
+        <input
+            type="text"
+            id="sender"
+            placeholder="example@gmail.com"
+        >
+
+        <label for="email">Email Content</label>
+        <textarea
+            id="email"
+            placeholder="Paste your email message here..."
+        ></textarea>
+
+        <div class="buttons">
+            <button id="analyzeBtn">Analyze Email</button>
+            <button id="sampleBtn" class="sample">
+                Try Sample
+            </button>
+            <button id="clearBtn" class="clear">
+                Clear
+            </button>
+        </div>
+
+        <div id="error" class="error" hidden>
+            Please enter an email subject or content.
+        </div>
+
+        <div id="result" class="result" hidden>
+            <h2 id="resultTitle"></h2>
+
+            <div class="score">
+                Spam Risk Score:
+                <strong id="score">0%</strong>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="message"></p>
+
+            <h3>Detection Reasons</h3>
+            <ul id="reasons"></ul>
+
+            <p class="warning">
+                Note: This is an educational detection system.
+                Always verify suspicious emails independently.
+            </p>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>How It Works</h2>
+
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>01. Input</h3>
+                <p>Enter email subject, sender and content.</p>
+            </div>
+
+            <div class="feature">
+                <h3>02. Analyze</h3>
+                <p>Check for suspicious phrases and links.</p>
+            </div>
+
+            <div class="feature">
+                <h3>03. Detect</h3>
+                <p>Display the spam risk score and result.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    MailGuard | Spam Email Detection Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
